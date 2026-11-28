@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Winnie swim \ud83c\udf0a",
-      "date": "2026-11-28",
-      "time": "10:40 AM",
-      "end": "2026-11-28T15:10:00+00:00",
-      "all_day": false,
-      "location": "Ymca\n191 Churchill Blvd, Saint John NB E2K 3E2, Canada",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "KV Santa Claus Parade ",
       "date": "2026-11-28",
       "time": "6:00 PM",
@@ -501,7 +491,7 @@
       "source": "outlook"
     }
   ],
-  "fetched_at": "2026-11-28T13:00:52.530152+00:00",
+  "fetched_at": "2026-11-28T20:56:01.613935+00:00",
   "calendars": [
     "outlook",
     "icloud"
