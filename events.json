@@ -489,9 +489,19 @@
       "location": null,
       "calendar": "Calendar",
       "source": "outlook"
+    },
+    {
+      "title": "Garbage day",
+      "date": "2026-12-29",
+      "time": "8:00 AM",
+      "end": "2026-12-29T13:00:00+00:00",
+      "all_day": false,
+      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
     }
   ],
-  "fetched_at": "2026-11-29T10:01:12.776591+00:00",
+  "fetched_at": "2026-11-29T18:42:30.669377+00:00",
   "calendars": [
     "outlook",
     "icloud"
