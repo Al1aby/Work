@@ -121,6 +121,16 @@
       "source": "icloud"
     },
     {
+      "title": "Kids Cut at Bubbles Haircare for Kids",
+      "date": "2026-12-05",
+      "time": "9:30 AM",
+      "end": "2026-12-05T14:00:00+00:00",
+      "all_day": false,
+      "location": "3-168 Rothesay Ave, Saint John, NB, E2J 2B5",
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
+    },
+    {
       "title": "Laure in office ",
       "date": "2026-12-07",
       "time": null,
@@ -491,7 +501,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-11-30T00:51:15.392709+00:00",
+  "fetched_at": "2026-11-30T09:35:19.697243+00:00",
   "calendars": [
     "outlook",
     "icloud"
