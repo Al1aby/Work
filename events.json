@@ -1,36 +1,6 @@
 {
   "events": [
     {
-      "title": "Pay day",
-      "date": "2026-12-01",
-      "time": null,
-      "end": "2026-12-02T00:00:00+00:00",
-      "all_day": true,
-      "location": null,
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
-      "title": "Hair appointment ",
-      "date": "2026-12-01",
-      "time": "7:30 PM",
-      "end": "2026-12-02T00:30:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Garbage day",
-      "date": "2026-12-01",
-      "time": "8:00 AM",
-      "end": "2026-12-01T13:00:00+00:00",
-      "all_day": false,
-      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "BY461A - Central Peninsula K-8 School - Coordination Meeting",
       "date": "2026-12-02",
       "time": "10:30 AM",
@@ -391,6 +361,16 @@
       "source": "icloud"
     },
     {
+      "title": "Allergy call for Winnie",
+      "date": "2026-12-21",
+      "time": "1:00 PM",
+      "end": "2026-12-21T20:00:00+00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
+    },
+    {
       "title": "Saint John Weekly Meeting",
       "date": "2026-12-21",
       "time": "9:00 AM",
@@ -501,7 +481,7 @@
       "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-01T11:35:11.786927+00:00",
+  "fetched_at": "2026-12-02T09:27:21.459707+00:00",
   "calendars": [
     "outlook",
     "icloud"
