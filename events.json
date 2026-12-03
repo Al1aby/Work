@@ -1,26 +1,6 @@
 {
   "events": [
     {
-      "title": "BY461A - Central Peninsula K-8 School - Coordination Meeting",
-      "date": "2026-12-02",
-      "time": "10:30 AM",
-      "end": "2026-12-02T15:30:00+00:00",
-      "all_day": false,
-      "location": "110 St James St, Saint John, NB E2L 1V7 - Foulem's site trailer",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
-      "title": "Video chat - Jade",
-      "date": "2026-12-02",
-      "time": "7:00 PM",
-      "end": "2026-12-03T00:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Laure physio",
       "date": "2026-12-03",
       "time": "5:00 PM",
@@ -155,6 +135,16 @@
       "date": "2026-12-09",
       "time": "12:30 PM",
       "end": "2026-12-09T17:15:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
+    },
+    {
+      "title": "Student/co-op Hiring 2027 ",
+      "date": "2026-12-10",
+      "time": "10:00 AM",
+      "end": "2026-12-10T14:30:00+00:00",
       "all_day": false,
       "location": "Microsoft Teams Meeting",
       "calendar": "Calendar",
@@ -481,7 +471,7 @@
       "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-02T09:27:21.459707+00:00",
+  "fetched_at": "2026-12-03T11:57:50.894037+00:00",
   "calendars": [
     "outlook",
     "icloud"
