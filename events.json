@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Laure off ",
-      "date": "2026-12-04",
-      "time": "12:00 PM",
-      "end": "2026-12-04T20:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Winnie swim \ud83c\udf0a",
       "date": "2026-12-05",
       "time": "10:40 AM",
@@ -481,7 +471,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-04T16:26:28.750132+00:00",
+  "fetched_at": "2026-12-04T23:27:23.759190+00:00",
   "calendars": [
     "outlook",
     "icloud"
