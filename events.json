@@ -1,42 +1,12 @@
 {
   "events": [
     {
-      "title": "Winnie swim \ud83c\udf0a",
-      "date": "2026-12-05",
-      "time": "10:40 AM",
-      "end": "2026-12-05T15:10:00+00:00",
-      "all_day": false,
-      "location": "Ymca\n191 Churchill Blvd, Saint John NB E2K 3E2, Canada",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Santa in the square",
       "date": "2026-12-05",
       "time": "5:00 PM",
       "end": "2026-12-05T23:00:00+00:00",
       "all_day": false,
       "location": "Hampton",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Aaron -  check & clean furnace filter ",
-      "date": "2026-12-05",
-      "time": "9:00 AM",
-      "end": "2026-12-05T14:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Kids Cut at Bubbles Haircare for Kids",
-      "date": "2026-12-05",
-      "time": "9:30 AM",
-      "end": "2026-12-05T14:00:00+00:00",
-      "all_day": false,
-      "location": "3-168 Rothesay Ave, Saint John, NB, E2J 2B5",
       "calendar": "Laure and Aaron ",
       "source": "icloud"
     },
@@ -481,7 +451,7 @@
       "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-05T13:48:28.699411+00:00",
+  "fetched_at": "2026-12-05T21:47:13.725700+00:00",
   "calendars": [
     "outlook",
     "icloud"
