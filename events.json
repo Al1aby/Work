@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Santa in the square",
-      "date": "2026-12-05",
-      "time": "5:00 PM",
-      "end": "2026-12-05T23:00:00+00:00",
-      "all_day": false,
-      "location": "Hampton",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Laure in office ",
       "date": "2026-12-07",
       "time": null,
@@ -451,7 +441,7 @@
       "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-05T21:47:13.725700+00:00",
+  "fetched_at": "2026-12-06T03:03:28.729357+00:00",
   "calendars": [
     "outlook",
     "icloud"
