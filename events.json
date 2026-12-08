@@ -1,14 +1,14 @@
 {
   "events": [
     {
-      "title": "Laure in office ",
-      "date": "2026-12-07",
-      "time": null,
-      "end": "2026-12-08T00:00:00+00:00",
-      "all_day": true,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
+      "title": "Aidan performance review chat",
+      "date": "2026-12-08",
+      "time": "2:00 PM",
+      "end": "2026-12-08T18:45:00+00:00",
+      "all_day": false,
+      "location": "Saint John Board room",
+      "calendar": "Calendar",
+      "source": "outlook"
     },
     {
       "title": "Laure massage",
@@ -431,7 +431,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-08T00:41:34.954308+00:00",
+  "fetched_at": "2026-12-08T11:18:44.193192+00:00",
   "calendars": [
     "outlook",
     "icloud"
