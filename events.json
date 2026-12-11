@@ -1,26 +1,6 @@
 {
   "events": [
     {
-      "title": "Student/co-op Hiring 2027 ",
-      "date": "2026-12-10",
-      "time": "10:00 AM",
-      "end": "2026-12-10T14:30:00+00:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
-      "title": "Classification Review",
-      "date": "2026-12-10",
-      "time": "1:30 PM",
-      "end": "2026-12-10T18:00:00+00:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "GEMTEC SJ Holiday Party",
       "date": "2026-12-11",
       "time": null,
@@ -39,6 +19,16 @@
       "location": null,
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
+      "date": "2026-12-11",
+      "time": "11:30 AM",
+      "end": "2026-12-11T16:00:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
     },
     {
       "title": "GEMTEC Christmas party",
@@ -69,6 +59,16 @@
       "location": "Port city primary care",
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
+      "date": "2026-12-14",
+      "time": "3:00 PM",
+      "end": "2026-12-14T19:30:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
     },
     {
       "title": "NCC meeting",
@@ -161,6 +161,16 @@
       "source": "icloud"
     },
     {
+      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
+      "date": "2026-12-15",
+      "time": "3:00 PM",
+      "end": "2026-12-15T19:30:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
+    },
+    {
       "title": "Laure therapy ",
       "date": "2026-12-15",
       "time": "7:00 PM",
@@ -191,10 +201,30 @@
       "source": "outlook"
     },
     {
+      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
+      "date": "2026-12-16",
+      "time": "3:00 PM",
+      "end": "2026-12-16T19:30:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
+    },
+    {
       "title": "Winston physio",
       "date": "2026-12-16",
       "time": "3:00 PM",
       "end": "2026-12-16T20:00:00+00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
+    },
+    {
+      "title": "Doula visit",
+      "date": "2026-12-17",
+      "time": "3:00 PM",
+      "end": "2026-12-17T21:00:00+00:00",
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron ",
@@ -351,12 +381,32 @@
       "source": "outlook"
     },
     {
+      "title": "Weekly checkup -  9th floor",
+      "date": "2026-12-30",
+      "time": "2:00 PM",
+      "end": "2026-12-30T19:00:00+00:00",
+      "all_day": false,
+      "location": "St. Joseph's Hospital\n130 Bayard Dr, St. John NB E2L 3L6, Canada",
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
+    },
+    {
       "title": "Aaron -  check & clean furnace filter ",
       "date": "2027-01-02",
       "time": "9:00 AM",
       "end": "2027-01-02T14:00:00+00:00",
       "all_day": false,
       "location": null,
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
+    },
+    {
+      "title": "Laure wart removal",
+      "date": "2027-01-04",
+      "time": "2:00 PM",
+      "end": "2027-01-04T19:00:00+00:00",
+      "all_day": false,
+      "location": "Atlantic Superstore\n115 Campbell Dr, Rothesay NB E2E 6E4, Canada",
       "calendar": "Laure and Aaron ",
       "source": "icloud"
     },
@@ -399,9 +449,19 @@
       "location": null,
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "Dad flight out",
+      "date": "2027-01-09",
+      "time": "11:00 AM",
+      "end": "2027-01-09T16:00:00+00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-10T10:43:40.967884+00:00",
+  "fetched_at": "2026-12-11T03:54:52.130803+00:00",
   "calendars": [
     "outlook",
     "icloud"
