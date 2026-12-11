@@ -21,16 +21,6 @@
       "source": "icloud"
     },
     {
-      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
-      "date": "2026-12-11",
-      "time": "11:30 AM",
-      "end": "2026-12-11T16:00:00+00:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "GEMTEC Christmas party",
       "date": "2026-12-11",
       "time": "6:00 PM",
@@ -161,16 +151,6 @@
       "source": "icloud"
     },
     {
-      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
-      "date": "2026-12-15",
-      "time": "3:00 PM",
-      "end": "2026-12-15T19:30:00+00:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "Laure therapy ",
       "date": "2026-12-15",
       "time": "7:00 PM",
@@ -201,16 +181,6 @@
       "source": "outlook"
     },
     {
-      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
-      "date": "2026-12-16",
-      "time": "3:00 PM",
-      "end": "2026-12-16T19:30:00+00:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "Winston physio",
       "date": "2026-12-16",
       "time": "3:00 PM",
@@ -221,20 +191,20 @@
       "source": "icloud"
     },
     {
-      "title": "Doula visit",
+      "title": "Winston doctor ",
       "date": "2026-12-17",
-      "time": "3:00 PM",
-      "end": "2026-12-17T21:00:00+00:00",
+      "time": "8:30 AM",
+      "end": "2026-12-17T13:30:00+00:00",
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron ",
       "source": "icloud"
     },
     {
-      "title": "Winston doctor ",
-      "date": "2026-12-17",
-      "time": "8:30 AM",
-      "end": "2026-12-17T13:30:00+00:00",
+      "title": "Doula visit",
+      "date": "2026-12-18",
+      "time": "3:00 PM",
+      "end": "2026-12-18T21:00:00+00:00",
       "all_day": false,
       "location": null,
       "calendar": "Laure and Aaron ",
@@ -461,7 +431,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-11T03:54:52.130803+00:00",
+  "fetched_at": "2026-12-11T20:34:19.801792+00:00",
   "calendars": [
     "outlook",
     "icloud"
