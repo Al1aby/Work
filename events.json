@@ -1,96 +1,6 @@
 {
   "events": [
     {
-      "title": "Laure dr appt 140",
-      "date": "2026-12-14",
-      "time": "1:40 PM",
-      "end": "2026-12-14T18:40:00+00:00",
-      "all_day": false,
-      "location": "Port city primary care",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
-      "date": "2026-12-14",
-      "time": "3:00 PM",
-      "end": "2026-12-14T19:30:00+00:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
-      "title": "NCC meeting",
-      "date": "2026-12-14",
-      "time": "7:00 PM",
-      "end": "2026-12-15T00:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Recycling day",
-      "date": "2026-12-14",
-      "time": "8:00 AM",
-      "end": "2026-12-14T13:00:00+00:00",
-      "all_day": false,
-      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Katie symperica",
-      "date": "2026-12-14",
-      "time": "8:00 PM",
-      "end": "2026-12-15T01:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Maternal Fetal Medicine appt - 930am",
-      "date": "2026-12-14",
-      "time": "8:30 AM",
-      "end": "2026-12-14T14:00:00+00:00",
-      "all_day": false,
-      "location": "Saint John Regional Hospital\n400 University Ave, Saint John NB E2L 4L2, Canada",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Lab Appointment at Saint John Regional Hospital",
-      "date": "2026-12-14",
-      "time": "8:30 AM",
-      "end": "2026-12-14T13:30:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Saint John Weekly Meeting",
-      "date": "2026-12-14",
-      "time": "9:00 AM",
-      "end": "2026-12-14T13:30:00+00:00",
-      "all_day": false,
-      "location": "Saint John Board room",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
-      "title": "Monday Meeting",
-      "date": "2026-12-14",
-      "time": "9:30 AM",
-      "end": "2026-12-14T14:00:00+00:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "Pay day",
       "date": "2026-12-15",
       "time": null,
@@ -109,6 +19,16 @@
       "location": "Element5 Spa\n1 Market Square Floor 2, Saint John NB E2L 4Z6, Canada",
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
+      "date": "2026-12-15",
+      "time": "3:00 PM",
+      "end": "2026-12-15T19:30:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
     },
     {
       "title": "Laure therapy ",
@@ -137,6 +57,16 @@
       "end": "2026-12-16T15:30:00+00:00",
       "all_day": false,
       "location": "110 St James St, Saint John, NB E2L 1V7 - Foulem's site trailer",
+      "calendar": "Calendar",
+      "source": "outlook"
+    },
+    {
+      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
+      "date": "2026-12-16",
+      "time": "3:00 PM",
+      "end": "2026-12-16T19:30:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
       "calendar": "Calendar",
       "source": "outlook"
     },
@@ -461,7 +391,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-14T06:46:47.276151+00:00",
+  "fetched_at": "2026-12-15T03:19:50.564124+00:00",
   "calendars": [
     "outlook",
     "icloud"
