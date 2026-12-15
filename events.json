@@ -11,42 +11,12 @@
       "source": "outlook"
     },
     {
-      "title": "Laure spa",
-      "date": "2026-12-15",
-      "time": "1:45 PM",
-      "end": "2026-12-15T19:00:00+00:00",
-      "all_day": false,
-      "location": "Element5 Spa\n1 Market Square Floor 2, Saint John NB E2L 4Z6, Canada",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Feb 2027 Share Transfer: Drop-In Call for Buyers (multiple call times to choose from)",
-      "date": "2026-12-15",
-      "time": "3:00 PM",
-      "end": "2026-12-15T19:30:00+00:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "Laure therapy ",
       "date": "2026-12-15",
       "time": "7:00 PM",
       "end": "2026-12-16T00:00:00+00:00",
       "all_day": false,
       "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Garbage day",
-      "date": "2026-12-15",
-      "time": "8:00 AM",
-      "end": "2026-12-15T13:00:00+00:00",
-      "all_day": false,
-      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
       "calendar": "Laure and Aaron ",
       "source": "icloud"
     },
@@ -389,9 +359,29 @@
       "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "GEMTEC - Performance Culture Workshop - Time Slot 2 (Choose only one)",
+      "date": "2027-01-14",
+      "time": "10:00 AM",
+      "end": "2027-01-14T17:00:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
+    },
+    {
+      "title": "Quarterly Meeting - Saint John Branch",
+      "date": "2027-01-14",
+      "time": "1:30 PM",
+      "end": "2027-01-14T18:00:00+00:00",
+      "all_day": false,
+      "location": "Fundy Coast Room",
+      "calendar": "Calendar",
+      "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-15T03:19:50.564124+00:00",
+  "fetched_at": "2026-12-15T23:40:14.976725+00:00",
   "calendars": [
     "outlook",
     "icloud"
