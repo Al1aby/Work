@@ -1,26 +1,6 @@
 {
   "events": [
     {
-      "title": "Pay day",
-      "date": "2026-12-15",
-      "time": null,
-      "end": "2026-12-16T00:00:00+00:00",
-      "all_day": true,
-      "location": null,
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
-      "title": "Laure therapy ",
-      "date": "2026-12-15",
-      "time": "7:00 PM",
-      "end": "2026-12-16T00:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "BY461A - Central Peninsula K-8 School - Coordination Meeting",
       "date": "2026-12-16",
       "time": "10:30 AM",
@@ -379,9 +359,19 @@
       "location": "Fundy Coast Room",
       "calendar": "Calendar",
       "source": "outlook"
+    },
+    {
+      "title": "Katie symperica",
+      "date": "2027-01-14",
+      "time": "8:00 PM",
+      "end": "2027-01-15T01:00:00+00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-15T23:40:14.976725+00:00",
+  "fetched_at": "2026-12-16T10:18:13.195445+00:00",
   "calendars": [
     "outlook",
     "icloud"
