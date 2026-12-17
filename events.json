@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Winston doctor ",
-      "date": "2026-12-17",
-      "time": "8:30 AM",
-      "end": "2026-12-17T13:30:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Doula visit",
       "date": "2026-12-18",
       "time": "3:00 PM",
@@ -351,7 +341,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-17T07:39:07.191935+00:00",
+  "fetched_at": "2026-12-17T14:38:39.992775+00:00",
   "calendars": [
     "outlook",
     "icloud"
