@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Winston physio",
-      "date": "2026-12-16",
-      "time": "3:00 PM",
-      "end": "2026-12-16T20:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Winston doctor ",
       "date": "2026-12-17",
       "time": "8:30 AM",
@@ -361,7 +351,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-16T19:59:48.016343+00:00",
+  "fetched_at": "2026-12-17T01:22:47.099827+00:00",
   "calendars": [
     "outlook",
     "icloud"
