@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Doula visit",
-      "date": "2026-12-18",
-      "time": "3:00 PM",
-      "end": "2026-12-18T21:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Cookie party",
       "date": "2026-12-19",
       "time": "2:30 PM",
@@ -321,7 +311,7 @@
       "source": "outlook"
     },
     {
-      "title": "Quarterly Meeting - Saint John Branch",
+      "title": "Canceled: Quarterly Meeting - Saint John Branch",
       "date": "2027-01-14",
       "time": "1:30 PM",
       "end": "2027-01-14T18:00:00+00:00",
@@ -351,7 +341,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-18T19:50:06.543666+00:00",
+  "fetched_at": "2026-12-18T23:26:19.008529+00:00",
   "calendars": [
     "outlook",
     "icloud"
