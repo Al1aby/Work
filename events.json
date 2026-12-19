@@ -171,6 +171,16 @@
       "source": "icloud"
     },
     {
+      "title": "Weekly Atlantic Operational Meeting",
+      "date": "2027-01-04",
+      "time": "10:30 AM",
+      "end": "2027-01-04T15:00:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
+    },
+    {
       "title": "Laure wart removal",
       "date": "2027-01-04",
       "time": "2:00 PM",
@@ -229,6 +239,16 @@
       "location": null,
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "Weekly Atlantic Operational Meeting",
+      "date": "2027-01-11",
+      "time": "10:30 AM",
+      "end": "2027-01-11T15:00:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
     },
     {
       "title": "NCC meeting",
@@ -341,7 +361,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-18T23:26:19.008529+00:00",
+  "fetched_at": "2026-12-19T02:30:15.583988+00:00",
   "calendars": [
     "outlook",
     "icloud"
