@@ -331,16 +331,6 @@
       "source": "outlook"
     },
     {
-      "title": "Canceled: Quarterly Meeting - Saint John Branch",
-      "date": "2027-01-14",
-      "time": "1:30 PM",
-      "end": "2027-01-14T18:00:00+00:00",
-      "all_day": false,
-      "location": "Fundy Coast Room",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "Katie symperica",
       "date": "2027-01-14",
       "time": "8:00 PM",
@@ -359,9 +349,29 @@
       "location": "Ymca\n191 Churchill Blvd, Saint John NB E2K 3E2, Canada",
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "Weekly Atlantic Operational Meeting",
+      "date": "2027-01-18",
+      "time": "10:30 AM",
+      "end": "2027-01-18T15:00:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
+    },
+    {
+      "title": "Saint John Weekly Meeting",
+      "date": "2027-01-18",
+      "time": "9:00 AM",
+      "end": "2027-01-18T13:30:00+00:00",
+      "all_day": false,
+      "location": "Saint John Board room",
+      "calendar": "Calendar",
+      "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-19T08:38:27.530747+00:00",
+  "fetched_at": "2026-12-19T14:41:43.874732+00:00",
   "calendars": [
     "outlook",
     "icloud"
