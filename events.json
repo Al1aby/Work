@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Bo\u2019s bdizzle",
-      "date": "2026-12-20",
-      "time": "11:00 AM",
-      "end": "2026-12-20T17:30:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Allergy call for Winnie",
       "date": "2026-12-21",
       "time": "1:00 PM",
@@ -371,7 +361,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-20T16:12:39.271581+00:00",
+  "fetched_at": "2026-12-20T20:07:57.551736+00:00",
   "calendars": [
     "outlook",
     "icloud"
