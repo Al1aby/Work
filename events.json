@@ -11,36 +11,6 @@
       "source": "icloud"
     },
     {
-      "title": "Saint John Weekly Meeting",
-      "date": "2026-12-21",
-      "time": "9:00 AM",
-      "end": "2026-12-21T13:30:00+00:00",
-      "all_day": false,
-      "location": "Saint John Board room",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
-      "title": "Laure dr appt 9am",
-      "date": "2026-12-21",
-      "time": "9:00 AM",
-      "end": "2026-12-21T14:00:00+00:00",
-      "all_day": false,
-      "location": "Port city primary care",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Monday Meeting",
-      "date": "2026-12-21",
-      "time": "9:30 AM",
-      "end": "2026-12-21T14:00:00+00:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "Compost day ",
       "date": "2026-12-22",
       "time": "8:00 AM",
@@ -117,6 +87,16 @@
       "end": "2026-12-29T13:00:00+00:00",
       "all_day": false,
       "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
+    },
+    {
+      "title": "Maternal Fetal Medicine appt - 11am",
+      "date": "2026-12-30",
+      "time": "10:15 AM",
+      "end": "2026-12-30T16:00:00+00:00",
+      "all_day": false,
+      "location": "Saint John Regional Hospital\n400 University Ave, Saint John NB E2L 4L2, Canada",
       "calendar": "Laure and Aaron ",
       "source": "icloud"
     },
@@ -229,6 +209,16 @@
       "location": "Microsoft Teams Meeting",
       "calendar": "Calendar",
       "source": "outlook"
+    },
+    {
+      "title": "Doctors appt ",
+      "date": "2027-01-11",
+      "time": "11:00 AM",
+      "end": "2027-01-11T15:30:00+00:00",
+      "all_day": false,
+      "location": "Chelsey drive ",
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
     },
     {
       "title": "NCC meeting",
@@ -371,7 +361,7 @@
       "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-21T09:45:23.892890+00:00",
+  "fetched_at": "2026-12-21T19:31:27.539366+00:00",
   "calendars": [
     "outlook",
     "icloud"
