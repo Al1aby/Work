@@ -359,9 +359,19 @@
       "location": null,
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "SAVE the DATE:  Strategic Planning session at Mont Tremblant (check-in Jan 19/check-out Jan 22)",
+      "date": "2027-01-20",
+      "time": null,
+      "end": "2027-01-22T00:00:00+00:00",
+      "all_day": true,
+      "location": null,
+      "calendar": "Calendar",
+      "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-21T02:42:13.713754+00:00",
+  "fetched_at": "2026-12-21T09:45:23.892890+00:00",
   "calendars": [
     "outlook",
     "icloud"
