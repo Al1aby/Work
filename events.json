@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Allergy call for Winnie",
-      "date": "2026-12-21",
-      "time": "1:00 PM",
-      "end": "2026-12-21T20:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Compost day ",
       "date": "2026-12-22",
       "time": "8:00 AM",
@@ -359,9 +349,19 @@
       "location": null,
       "calendar": "Calendar",
       "source": "outlook"
+    },
+    {
+      "title": "Massage Treatment with Jen Taylor",
+      "date": "2027-01-20",
+      "time": "5:00 PM",
+      "end": "2027-01-20T22:00:00+00:00",
+      "all_day": false,
+      "location": "Jen Taylor Massage Therapy, 114 Logie Dr, Hampton, NB, E5N 5T2",
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-21T19:31:27.539366+00:00",
+  "fetched_at": "2026-12-22T01:53:15.886657+00:00",
   "calendars": [
     "outlook",
     "icloud"
