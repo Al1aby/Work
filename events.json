@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Mom & Dad arrive ",
-      "date": "2026-12-24",
-      "time": "10:30 AM",
-      "end": "2026-12-24T14:30:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Thomas dinner @ M&K\u2019s",
       "date": "2026-12-28",
       "time": "3:00 PM",
@@ -349,9 +339,19 @@
       "location": null,
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "Winnie swim \ud83c\udf0a",
+      "date": "2027-01-23",
+      "time": "10:40 AM",
+      "end": "2027-01-23T15:10:00+00:00",
+      "all_day": false,
+      "location": "Ymca\n191 Churchill Blvd, Saint John NB E2K 3E2, Canada",
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-24T07:54:07.665746+00:00",
+  "fetched_at": "2026-12-24T15:30:53.518438+00:00",
   "calendars": [
     "outlook",
     "icloud"
