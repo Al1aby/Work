@@ -351,6 +351,16 @@
       "source": "icloud"
     },
     {
+      "title": "Weekly Atlantic Operational Meeting",
+      "date": "2027-01-25",
+      "time": "10:30 AM",
+      "end": "2027-01-25T15:00:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
+    },
+    {
       "title": "Recycling day",
       "date": "2027-01-25",
       "time": "8:00 AM",
@@ -371,7 +381,7 @@
       "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-26T13:47:31.007742+00:00",
+  "fetched_at": "2026-12-26T18:41:03.552415+00:00",
   "calendars": [
     "outlook",
     "icloud"
