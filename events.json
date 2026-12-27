@@ -379,9 +379,19 @@
       "location": "Saint John Board room",
       "calendar": "Calendar",
       "source": "outlook"
+    },
+    {
+      "title": "Pay day",
+      "date": "2027-01-26",
+      "time": null,
+      "end": "2027-01-27T00:00:00+00:00",
+      "all_day": true,
+      "location": null,
+      "calendar": "Calendar",
+      "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-27T01:50:15.521501+00:00",
+  "fetched_at": "2026-12-27T08:27:47.164396+00:00",
   "calendars": [
     "outlook",
     "icloud"
