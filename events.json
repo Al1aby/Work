@@ -11,26 +11,6 @@
       "source": "icloud"
     },
     {
-      "title": "Recycling day",
-      "date": "2026-12-28",
-      "time": "8:00 AM",
-      "end": "2026-12-28T13:00:00+00:00",
-      "all_day": false,
-      "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "Saint John Weekly Meeting",
-      "date": "2026-12-28",
-      "time": "9:00 AM",
-      "end": "2026-12-28T13:30:00+00:00",
-      "all_day": false,
-      "location": "Saint John Board room",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "Pay day",
       "date": "2026-12-29",
       "time": null,
@@ -399,9 +379,19 @@
       "location": "249 Route 100\nHampton NB E5N 6Z3\nCanada",
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "BY461A - Central Peninsula K-8 School - Coordination Meeting",
+      "date": "2027-01-27",
+      "time": "10:30 AM",
+      "end": "2027-01-27T15:30:00+00:00",
+      "all_day": false,
+      "location": "110 St James St, Saint John, NB E2L 1V7 - Foulem's site trailer",
+      "calendar": "Calendar",
+      "source": "outlook"
     }
   ],
-  "fetched_at": "2026-12-28T05:56:18.722267+00:00",
+  "fetched_at": "2026-12-28T16:05:16.436257+00:00",
   "calendars": [
     "outlook",
     "icloud"
