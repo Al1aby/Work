@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Thomas dinner @ M&K\u2019s",
-      "date": "2026-12-28",
-      "time": "3:00 PM",
-      "end": "2026-12-28T22:00:00+00:00",
-      "all_day": false,
-      "location": null,
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Pay day",
       "date": "2026-12-29",
       "time": null,
@@ -389,9 +379,29 @@
       "location": "110 St James St, Saint John, NB E2L 1V7 - Foulem's site trailer",
       "calendar": "Calendar",
       "source": "outlook"
+    },
+    {
+      "title": "Lunch & Learn: Using GEMTEC's Microsoft Templates - Craig Dupuis",
+      "date": "2027-01-27",
+      "time": "12:30 PM",
+      "end": "2027-01-27T17:15:00+00:00",
+      "all_day": false,
+      "location": "Microsoft Teams Meeting",
+      "calendar": "Calendar",
+      "source": "outlook"
+    },
+    {
+      "title": "Dentist apt",
+      "date": "2027-01-27",
+      "time": "3:50 PM",
+      "end": "2027-01-27T20:50:00+00:00",
+      "all_day": false,
+      "location": null,
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-28T16:05:16.436257+00:00",
+  "fetched_at": "2026-12-29T00:37:46.350151+00:00",
   "calendars": [
     "outlook",
     "icloud"
