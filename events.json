@@ -1,16 +1,6 @@
 {
   "events": [
     {
-      "title": "Weekly checkup -  9th floor",
-      "date": "2026-12-30",
-      "time": "2:00 PM",
-      "end": "2026-12-30T19:00:00+00:00",
-      "all_day": false,
-      "location": "St. Joseph's Hospital\n130 Bayard Dr, St. John NB E2L 3L6, Canada",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
       "title": "Aaron -  check & clean furnace filter ",
       "date": "2027-01-02",
       "time": "9:00 AM",
@@ -361,7 +351,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-30T17:32:37.832956+00:00",
+  "fetched_at": "2026-12-30T22:58:37.084690+00:00",
   "calendars": [
     "outlook",
     "icloud"
