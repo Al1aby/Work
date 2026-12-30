@@ -1,26 +1,6 @@
 {
   "events": [
     {
-      "title": "Maternal Fetal Medicine appt - 11am",
-      "date": "2026-12-30",
-      "time": "10:15 AM",
-      "end": "2026-12-30T16:00:00+00:00",
-      "all_day": false,
-      "location": "Saint John Regional Hospital\n400 University Ave, Saint John NB E2L 4L2, Canada",
-      "calendar": "Laure and Aaron ",
-      "source": "icloud"
-    },
-    {
-      "title": "BY461A - Central Peninsula K-8 School - Coordination Meeting",
-      "date": "2026-12-30",
-      "time": "10:30 AM",
-      "end": "2026-12-30T15:30:00+00:00",
-      "all_day": false,
-      "location": "110 St James St, Saint John, NB E2L 1V7 - Foulem's site trailer",
-      "calendar": "Calendar",
-      "source": "outlook"
-    },
-    {
       "title": "Weekly checkup -  9th floor",
       "date": "2026-12-30",
       "time": "2:00 PM",
@@ -381,7 +361,7 @@
       "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-30T09:56:24.557287+00:00",
+  "fetched_at": "2026-12-30T17:32:37.832956+00:00",
   "calendars": [
     "outlook",
     "icloud"
