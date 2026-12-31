@@ -349,9 +349,19 @@
       "location": null,
       "calendar": "Laure and Aaron ",
       "source": "icloud"
+    },
+    {
+      "title": "Winnie swim \ud83c\udf0a",
+      "date": "2027-01-30",
+      "time": "10:40 AM",
+      "end": "2027-01-30T15:10:00+00:00",
+      "all_day": false,
+      "location": "Ymca\n191 Churchill Blvd, Saint John NB E2K 3E2, Canada",
+      "calendar": "Laure and Aaron ",
+      "source": "icloud"
     }
   ],
-  "fetched_at": "2026-12-31T11:37:42.196804+00:00",
+  "fetched_at": "2026-12-31T19:02:32.160066+00:00",
   "calendars": [
     "outlook",
     "icloud"
